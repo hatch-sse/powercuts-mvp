@@ -1,7 +1,15 @@
 postcode_sector,network,outage_type,outage_count,total_customers_affected,time_off_supply_hours_total_approx
-KW14 7,SHEPD,HV,1,27,0.34
+KW14 7,SHEPD,HV,1,27,7.33
+GU9 9,SEPD,LV,1,27,6.99
+KW17 2,SHEPD,HV,1,5,6.99
+BH20 5,SEPD,HV,1,97,0.0
+DD1 1,SHEPD,LV,1,21,0.0
+DD3 7,SHEPD,LV,1,21,0.0
+DD5 4,SHEPD,LV,1,21,0.0
+DT2 8,SEPD,HV,1,97,0.0
 GU16 8,SEPD,LV,1,27,0.0
-GU9 9,SEPD,LV,1,27,0.0
-KW17 2,SHEPD,HV,1,5,0.0
 SL4 4,SEPD,LV,1,6,0.0
+SP6 1,SEPD,HV,1,218,0.0
+SP6 3,SEPD,HV,1,218,0.0
+SP7 9,SEPD,HV,1,19,0.0
 UB6 9,SEPD,LV,1,7,0.0
